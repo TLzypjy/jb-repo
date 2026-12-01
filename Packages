@@ -1905,3 +1905,18 @@ Size: 391704
 MD5sum: b7928cb622c11ed83b1fc2f30a4b2b7d
 SHA1: 2afe016e98d619e5b443d00e61d3e9a533058aab
 SHA256: e912b17debe4fe9ab2de97f31d1b782149bebf6fe3d955ab4508738758ffbb4c
+
+Package: com.siwenjiajia.tweak.dy414
+Name: 抖音优化（免授权）
+Version: 41.4.0
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: siwenjiajia
+Maintainer: siwenjiajia
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Description: 抖音优化插件
+Filename: debs/com.siwenjiajia.tweak.dy414_41.4.0_iphoneos-arm64.deb
+Size: 6729228
+MD5sum: cd55faffbf2eb6c6bab7bb1b005861fc
+SHA1: 305a69faba06e47bfa1ca2addca8b2806452e08b
+SHA256: 73e5405ef9885cf6b203bbd94b01e738e2f64bdedad3ea81fc545df1fe92bcf8
