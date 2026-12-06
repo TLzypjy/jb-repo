@@ -1920,3 +1920,20 @@ Size: 6729228
 MD5sum: cd55faffbf2eb6c6bab7bb1b005861fc
 SHA1: 305a69faba06e47bfa1ca2addca8b2806452e08b
 SHA256: 73e5405ef9885cf6b203bbd94b01e738e2f64bdedad3ea81fc545df1fe92bcf8
+
+Package: com.thefool.ccaudioplay
+Name: CCAudioPlay 控制中心播放器美化
+Version: 2.0
+Architecture: iphoneos-arm64e
+Section: 系统美化
+Author: thefool
+Maintainer: thefool
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://huayuarc.github.io/icon/CCAudioPlay.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.thefool.ccaudioplay.json
+Description: 控制中心音频播放器美化插件，TL 回收站基于原版 CCAudioPlay 二次修改。在保留原版界面美化的基础上，新增素材库与播放控制增强，支持随机播放、顺序播放、固定播放三种模式，并优化控制中心收放时的播放联动。
+Filename: debs/com.thefool.ccaudioplay_2.0_iphoneos-arm64e.deb
+Size: 25276452
+MD5sum: 39e49a7dcc40baff8766389fd4d93c7c
+SHA1: f11feba0d9eb3be19dacc136d57e8f29db7035e4
+SHA256: 3447a19c8b1654d0506a34a37018e157bfcf4f38b4506e742820430777f8e82c
