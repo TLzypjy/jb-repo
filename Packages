@@ -1954,3 +1954,19 @@ Size: 2645774
 MD5sum: 8e240fe54c3fc66b6491e1a8f94aeb61
 SHA1: 790dfac99c46862d3657448ffd3740c0c7e74211
 SHA256: eb32038ebf7fa515e24b106f5f18d8ad43a11a7942e04a433ba47423b2ace9fb
+
+Package: com.tlzypjy.douyinvirtualreward
+Name: 抖音虚拟打赏（免授权）
+Version: 1.0
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: TL回收站
+Maintainer: TL回收站
+Depends: mobilesubstrate, firmware (>= 14.0)
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.tlzypjy.douyinvirtualreward.json
+Description: 抖音直播间本地虚拟打赏插件：在直播间内本地模拟刷礼物、虚拟钻石余额与财富等级徽章，播放官方全屏特效和公屏消息，全程零扣真实钻石。
+Filename: debs/com.tlzypjy.douyinvirtualreward_1.0_iphoneos-arm64.deb
+Size: 130390
+MD5sum: d633de75f846df133cfc8128bf2b816a
+SHA1: 59bdbe756dc3e50e684b5a148250397a6ad93207
+SHA256: c8e9df27ce02acdfd292b7be7cd4353038e3bed97b2bf03f1573213a00d4f759
