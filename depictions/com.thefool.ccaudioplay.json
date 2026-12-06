@@ -1,0 +1,29 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#007AFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "控制中心音频播放器美化插件，TL 回收站基于原版 CCAudioPlay 二次修改。在保留原版界面美化的基础上，新增素材库与播放控制增强，支持随机播放、顺序播放、固定播放三种模式，并优化控制中心收放时的播放联动。\n\n**核心功能**\n\n- 素材库：内置音频素材管理，可添加、导入、预览、删除自定义音频\n- 播放模式：随机播放 / 顺序播放 / 固定播放，一键切换\n- 播放联动：关闭控制中心时自动暂停播放，重新下拉控制中心后自动继续播放\n- 播放器美化：控制中心音频模块界面美化（原版功能完整保留）",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 10,
+          "itemSize": "{750, 1624}",
+          "screenshots": [
+            {
+              "accessibilityText": "CCAudioPlay 素材库",
+              "url": "https://tlzypjy.github.io/jb-repo/screenshots/ccaudioplay_1.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
