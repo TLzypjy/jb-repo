@@ -1,0 +1,18 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#007AFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "全局液态玻璃套装，覆盖控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件，折射参数可细调。支持 iOS 15.0～17.x（arm64 无根）。\n\n**核心功能**\n\n- 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标\n- 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式\n- 灵动岛：背景、边框、渐变参数可调\n- 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效\n- 组件与通知：小组件、通知卡片玻璃化\n- 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率\n\n**说明**\n\n- 安装后会自动注销相关进程，设置入口：设置 → GlasscapeX\n- 兼容 firmware >= 15.0 且 < 18.0",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    }
+  ]
+}
