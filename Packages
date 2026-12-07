@@ -2004,3 +2004,20 @@ Size: 511346
 MD5sum: ac9a5e8a33cf5aaca39ed5276010c445
 SHA1: 95d4fa019b579817ec9eebf78fb7a9cd58ebd86f
 SHA256: 55ba25d753ac52e6143c9ceab0d8c8a85db8745589924baab26f56801b279b29
+
+Package: xyz.cypwn.swipedeck
+Name: swipedeck-快捷助手（免授权）
+Version: 0.6.8-11
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: zooah212
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), preferenceloader
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义。
+Filename: debs/xyz.cypwn.swipedeck_0.6.8-11_iphoneos-arm64.deb
+Size: 3644694
+MD5sum: 194406f497c3e92408bd2d674836a73a
+SHA1: f2bf2adef63e8a7ecf067e82be2d841513e10db8
+SHA256: 629bf842ff0745fab80c1853bfc42ea1b8a7faf3d6cfaa1a93ce26f8aef581de
