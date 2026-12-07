@@ -1970,3 +1970,20 @@ Size: 130390
 MD5sum: d633de75f846df133cfc8128bf2b816a
 SHA1: 59bdbe756dc3e50e684b5a148250397a6ad93207
 SHA256: c8e9df27ce02acdfd292b7be7cd4353038e3bed97b2bf03f1573213a00d4f759
+
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX（隐根）
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Section: 系统美化
+Author: binglan
+Maintainer: binglan
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/ccprimex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.kongzhidiy.json
+Description: 控制中心美化插件，隐根（RootHide）免挂载纯净版，已移除授权校验，安装即用。
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 506162
+MD5sum: 80b63cef128642bbc613cd2c1fb369d1
+SHA1: 784caaecf6dc53f1ba7cd2e8f2cf1fe8b377716f
+SHA256: ae99240e9066050fd02d41a5664dc2bb5806f6a1e513b36e6ae90817f6887194
