@@ -1,0 +1,18 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#007AFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "控制中心美化插件，隐根（RootHide）免挂载纯净版，已移除授权校验，安装即用。\n\n**核心功能**\n\n- 控制中心模块美化：2×1 及常规模块背景、圆角与透明度可调\n- 背景素材：自定义控制中心背景，暗黑/浅色两套素材自动切换\n- 视频背景：支持随机视频背景轮播\n- 免挂载：无需挂载文件系统即可生效，适配 RootHide 越狱环境\n\n**使用说明**\n\n- 设置路径：设置 → CCPrimeX\n- 修改后注销或重启 SpringBoard 生效\n- 素材目录：`/var/mobile/CCPrimeX` 下放置「暗黑模式背景素材」「浅色模式背景素材」\n- 支持 iOS 15.0 及以上，arm64e 架构",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    }
+  ]
+}
