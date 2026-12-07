@@ -1971,7 +1971,7 @@ MD5sum: d633de75f846df133cfc8128bf2b816a
 SHA1: 59bdbe756dc3e50e684b5a148250397a6ad93207
 SHA256: c8e9df27ce02acdfd292b7be7cd4353038e3bed97b2bf03f1573213a00d4f759
 
-Package: com.binglan.kongzhidiy
+Package: com.binglan.ccprimex.roothide
 Name: CCPrimeX（隐根）
 Version: 9.9.9
 Architecture: iphoneos-arm64e
@@ -1980,10 +1980,27 @@ Author: binglan
 Maintainer: binglan
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Icon: https://tlzypjy.github.io/jb-repo/screenshots/ccprimex_icon.png
-SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.kongzhidiy.json
-Description: 控制中心美化插件，隐根（RootHide）免挂载纯净版，已移除授权校验，安装即用。
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
-Size: 506162
-MD5sum: 80b63cef128642bbc613cd2c1fb369d1
-SHA1: 784caaecf6dc53f1ba7cd2e8f2cf1fe8b377716f
-SHA256: ae99240e9066050fd02d41a5664dc2bb5806f6a1e513b36e6ae90817f6887194
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.ccprimex.roothide.json
+Description: 控制中心美化插件，隐根（RootHide）纯净版，已移除授权校验，安装即用。
+Filename: debs/com.binglan.ccprimex.roothide_9.9.9_iphoneos-arm64e.deb
+Size: 506170
+MD5sum: b3916541a44c62c69c5bfa882dbd6307
+SHA1: 2f33ac1adf53a99e4a446309bfda5f12ad71a4c4
+SHA256: 950537d10c0982180308e878920ae52ba7d972828966fa9c5d5f55e9ea42e139
+
+Package: com.binglan.ccprimex.rootless
+Name: CCPrimeX（无根）
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Section: 系统美化
+Author: binglan
+Maintainer: binglan
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/ccprimex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.ccprimex.rootless.json
+Description: 控制中心美化插件，无根（Rootless）纯净版，已移除授权校验，安装即用。
+Filename: debs/com.binglan.ccprimex.rootless_9.9.9_iphoneos-arm64.deb
+Size: 511346
+MD5sum: ac9a5e8a33cf5aaca39ed5276010c445
+SHA1: 95d4fa019b579817ec9eebf78fb7a9cd58ebd86f
+SHA256: 55ba25d753ac52e6143c9ceab0d8c8a85db8745589924baab26f56801b279b29
