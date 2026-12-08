@@ -2054,3 +2054,18 @@ Size: 3509592
 MD5sum: d37800abc8c249483104c7d7df7bfbda
 SHA1: e83150b68919e1bbedbc7a259e56bd711a67a576
 SHA256: 5c951c5588459d9dec97bf6e193c52808cd59dc5c80d8966ea963786b93d7dcb
+
+Package: com.codex.ccplayer
+Name: CC 播放器（免授权）
+Version: 1.7.599
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: 夜辰
+Maintainer: 夜辰
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。
+Filename: debs/com.codex.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309704
+MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
+SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
+SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
