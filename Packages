@@ -2069,3 +2069,54 @@ Size: 4309704
 MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
 SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
 SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
+
+Package: com.wkk.copylogx
+Name: CopylogX（wkk）
+Version: 1.2-3
+Architecture: iphoneos-arm64e
+Section: 实用工具
+Author: wkk
+Maintainer: wkk
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+Description: 剪贴板与复制历史面板插件，从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏。
+Filename: debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
+Size: 261416
+MD5sum: d3f2c1fde62593c26f809da4bc472678
+SHA1: b68f0dbd2446c5460753d3ac737f9c76be5a556d
+SHA256: ecbe2e9b470a7f7c4f2d064d283cf556666dc43a99757ddb12b13811fedc4c45
+
+Package: com.wkk.keyboardx
+Name: KeyboardX（wkk）
+Version: 1.2-2end
+Architecture: iphoneos-arm64e
+Section: 实用工具
+Author: wkk
+Maintainer: wkk
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.keyboardx.json
+Description: 键盘外观与手感自定义插件，覆盖系统输入法与微信、搜狗、百度、讯飞、豆包等第三方输入法。
+Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e.deb
+Size: 75354
+MD5sum: 4c5ee5467665d6a9d13d76856748cf06
+SHA1: 90892cd8c0b6b74574245295040a58d90d21d691
+SHA256: 2205d0b35aa6255aa49dbb3b4d301022fb553ec910eeab4fd63893e1c67426b7
+
+Package: com.wkk.systembox
+Name: SystemX（wkk）
+Version: 1.5-8end
+Architecture: iphoneos-arm64e
+Section: 实用工具
+Author: wkk
+Maintainer: wkk
+Depends: mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.systembox.json
+Description: wkk 的系统美化合集插件，把时间日期、锁屏时钟、桌面、相册等系统界面项集中到一个面板里开关调整。
+Filename: debs/com.wkk.systembox_1.5-8end_iphoneos-arm64e.deb
+Size: 591932
+MD5sum: cc3e01b23a24b0ba3b9589e8becad290
+SHA1: 8865739b52ddd33a1669d9be07f456b3f7c78931
+SHA256: fa2ce1fcebf41f59402d15daf2aebba6ca4fcedb6b3de820a063899d3c9fac3c
