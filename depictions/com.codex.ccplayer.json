@@ -1,0 +1,18 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#007AFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。\n\n**核心功能**\n\n- 模块布局：自定义封面、标题、歌词、进度条的位置与尺寸，支持 3x2 与 4x2 两种规格\n- 封面遮罩：内置 Canvas、CircleRadius、Default、DiscAlt2、Faded、HalfDisc、Radius、Rose 等多套遮罩，也可导入自制素材\n- 显示项开关：专辑图、歌词、进度条、专辑进度环、暂停或无后台时隐藏按钮、不放歌时显示按钮\n- 触觉反馈、自动日志收集、外观自定义、背景与素材\n- 配置管理：一键导出 / 导入配置，支持重置为默认\n\n**使用说明**\n\n- 设置路径：设置 → cc播放器设置\n- 控制中心里要添加「音乐」模块才会显示效果，需有正在播放的音频\n- 本版 1.7.599 为无根版（arm64），支持 iOS 14.0 及以上；隐根机型请在版本列表里选 1.7.226-1",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    }
+  ]
+}
