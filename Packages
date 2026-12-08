@@ -2037,3 +2037,20 @@ Size: 2548644
 MD5sum: dd4e6bfa020577224985815ea386d2ff
 SHA1: 34fd102429e9712c30137da405fe626fa4a3a3e1
 SHA256: 41d4f5ded5707a8d0cf64c86aeaa469482c671b9d33ea0cb13602ecdb74ef594
+
+Package: org.coolstar.sileo
+Name: Sileo（增强版）
+Version: 2.5.1-17
+Architecture: iphoneos-arm64e
+Section: 实用工具
+Author: wwg151 <wwg151@users.noreply.github.com>
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/org.coolstar.sileo.json
+Description: Sileo 增强版 2.5.1-17，现代化 APT 包管理前端，用于浏览、搜索、安装与管理越狱插件与系统包。
+Filename: debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e.deb
+Size: 3509592
+MD5sum: d37800abc8c249483104c7d7df7bfbda
+SHA1: e83150b68919e1bbedbc7a259e56bd711a67a576
+SHA256: 5c951c5588459d9dec97bf6e193c52808cd59dc5c80d8966ea963786b93d7dcb
