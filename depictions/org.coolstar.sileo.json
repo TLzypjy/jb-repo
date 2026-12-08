@@ -1,0 +1,18 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#007AFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "Sileo 增强版 2.5.1-17，现代化 APT 包管理前端，用来浏览、搜索、安装与管理越狱插件和系统包。\n\n**说明**\n\n- 包名保持 `org.coolstar.sileo`，安装后直接覆盖或升级原 Sileo，桌面图标和源、已购记录都保留\n- 架构 `iphoneos-arm64e`，仅支持 A12 及以上机型与 arm64e 无根环境（palera1n rootless、Dopamine 等）\n- 依赖 apt / dpkg / coreutils / libzstd1 等保持原样，安装时由 Sileo 自行补齐\n- 已内置简体中文界面\n\n**注意**\n\n- 这是包管理器本体，装错了会影响源和插件安装，建议先在 Filza 或终端用 `dpkg -i` 试装，异常时回滚旧版\n- 升级后若源列表为空，重新添加 `https://tlzypjy.github.io/jb-repo/` 即可",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    }
+  ]
+}
