@@ -2120,3 +2120,37 @@ Size: 591932
 MD5sum: cc3e01b23a24b0ba3b9589e8becad290
 SHA1: 8865739b52ddd33a1669d9be07f456b3f7c78931
 SHA256: fa2ce1fcebf41f59402d15daf2aebba6ca4fcedb6b3de820a063899d3c9fac3c
+
+Package: com.wkk.copylogx
+Name: CopylogX（wkk）
+Version: 1.2-7
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: wkk
+Maintainer: wkk
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+Description: 剪贴板与复制历史面板插件。从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏；1.2-7 新增删除音效与更细的面板参数。
+Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
+Size: 876180
+MD5sum: c0b8fbbf29438c585f98b01ae5cca4a9
+SHA1: df298235c79e75865f0fd5dace71adfc5876d2f9
+SHA256: 21b86f6d0208d65f7ba1e871b80c62038fe126346f8ec0b8458e3c693d0ecc2c
+
+Package: com.wkk.systembox
+Name: SystemX（wkk）
+Version: 2.0-2
+Architecture: iphoneos-arm64
+Section: 实用工具
+Author: wkk
+Maintainer: wkk
+Depends: mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.systembox.json
+Description: 系统美化与功能增强合集插件。2.0 版新增状态栏网速、时间详情卡片、Dock 分页、桌面布局，开关按「时间日期 / 桌面 / 常规 / 禁用隐藏 / 相册」分类整理。
+Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+Size: 446664
+MD5sum: 228a763a2fd0eec7028a9d6c53882bb5
+SHA1: 91c5ffe20054a1aebed40ee4c0e26d398ae45797
+SHA256: fd01ecab9dfc502268a396d2be48cd6f183b3647b452272e732c8b3589592ed0
